@@ -51,9 +51,11 @@ class GMPSolver(object):
 
     def projection(self, grads):
         pc_grad = deepcopy(grads)
-        for g_i in pc_grad:
-            random.shuffle(grads)
-            for g_j in grads:
+        for i, g_i in enumerate(pc_grad):
+            order = [j for j in range(len(grads)) if j != i]
+            random.shuffle(order)
+            for j in order:
+                g_j = grads[j]
                 g_i_g_j = sum([
                     torch.dot(grad_i.flatten(), grad_j.flatten()) for grad_i, grad_j in zip(g_i, g_j)
                 ])

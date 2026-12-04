@@ -1,7 +1,5 @@
 # GMAR: Gradient-Manipulated Adaptive Router for Industrial Quality Prediction
 
-## Introduction
-
 This repository is the official implementation of "GMAR: Gradient-Manipulated Adaptive Router for Industrial Quality Prediction".
 
 ## Requirements
@@ -17,7 +15,7 @@ This repository is the official implementation of "GMAR: Gradient-Manipulated Ad
 
 
 ## Data Acquisition
-The data will be daily updated after peer review process. Now we have provided a open-sourced industrial data SRU for debugging.
+The EPP dataset will be available upon request after the paper is accepted. As the dataset is associated with an ongoing project within our research group, any subsequent use must acknowledge the relevant institutional affiliation(s), which will be specified when the data is shared. The publicly available SRU industrial dataset is currently provided for debugging.
 
 
 
