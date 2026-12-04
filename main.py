@@ -271,15 +271,15 @@ if __name__ == '__main__':
     parser.add_argument('--test_best', default=True, action=EvalAction)
     parser.add_argument('--rerun', default=False, action='store_true')
 
-    parser.add_argument('--shift', type=int, default=1)
-    parser.add_argument('--window', type=int, default=6, help='window size')
+    parser.add_argument('--shift', type=int, default=12)
+    parser.add_argument('--window', type=int, default=12, help='window size')
     parser.add_argument('--n_head', type=int, default=4, help='number of heads')
-    parser.add_argument('--hidden_dim', type=int, default=64, help='default=64')
+    parser.add_argument('--hidden_dim', type=int, default=128, help='default=128')
     parser.add_argument('--lambda_r', type=float, default=1.0)
     parser.add_argument('--round', type=int, default=2)
 
     parser.add_argument('--clip', type=float, default=10., help='gradient clipping')
-    parser.add_argument('--num_epoch', type=int, default=2000)
+    parser.add_argument('--num_epoch', type=int, default=200)
     parser.add_argument('--batch_size', type=int, default=256)
     parser.add_argument('--dropout', type=float, default=0, help='(0 = no dropout)')
     parser.add_argument('--device', default='cuda')
@@ -296,14 +296,14 @@ if __name__ == '__main__':
     parser.add_argument('--step_size', type=int, default=10)
 
     # for GMP solver
-    parser.add_argument('--solver', type=str, default='linear')
+    parser.add_argument('--solver', type=str, default='gmp')
     parser.add_argument('--loss_scale', default=None, action=EvalAction)
     parser.add_argument("--grad_reduction", default="mean", type=str)
 
     # for AOR
-    parser.add_argument("--n_exp", default=3, type=int)
-    parser.add_argument("--n_exp_shared", default=3, type=int)
-    parser.add_argument("--layerE", default=2, type=int)
+    parser.add_argument("--n_exp", default=4, type=int)
+    parser.add_argument("--n_exp_shared", default=4, type=int)
+    parser.add_argument("--layerE", default=3, type=int)
     parser.add_argument("--layerT", default=1, type=int)
     parser.add_argument("--exp_type", default="mlp", type=str)
     parser.add_argument("--gate_type", default="softmax", type=str)
