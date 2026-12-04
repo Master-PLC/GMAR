@@ -4,12 +4,6 @@
 
 This repository is the official implementation of "GMAR: Gradient-Manipulated Adaptive Router for Industrial Quality Prediction".
 
-
-**Abstract**:
-
-> The precise prediction of quality using multivariate soft sensors is increasingly vital for improving industrial manufacturing efficiencies. However, the application of parameter-sharing in these systems  presents two substantial challenges: (1) catastrophic interference, where indiscriminate parameter sharing across divergent objectives undermines overall performance; (2) seesaw optimization, where conflicting gradients prioritize one objective at the expense of others, leading to imbalanced optimization. To handle these challenges, we introduce the Gradient-Manipulated Adaptive Router (GMAR) framework, designed to handling these specific issues. For the issue (1), we develop an Adaptive Objective Routing (AOR) module, which integrates objective-specific and objective-shared experts through residual gating networks, facilitating objective-aware parameter sharing and thus mitigating catastrophic interference. For the issue (2), we propose a Gradient Manipulating (GMP) module, which employs a strategy to eliminates conflicting gradient components, achieving balanced optimization across objectives and thereby handling seesaw optimization. Our empirical studies on the EPP dataset, originating from erythromycin production processes, confirm that the GMAR framework provides enhanced predictive accuracy and a more balanced optimization approach.
-
-
 ## Requirements
 
 - Python 3.8 or higher
